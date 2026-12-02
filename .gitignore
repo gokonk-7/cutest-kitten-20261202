@@ -1,0 +1,14 @@
+# make.fun kit and competition files — never commit these.
+kit/
+competition.json
+requirements.json
+kit.tar.gz
+kit-api.json
+
+# Python artefacts.
+__pycache__/
+*.pyc
+
+# Local run output.
+output/
+/output/
